@@ -1,0 +1,13 @@
+{
+  "name": "brionel-test",
+  "owner": { "name": "BRIONEL" },
+  "metadata": { "description": "Тестовый маркетплейс BRIONEL для проверки обновлений плагинов" },
+  "plugins": [
+    {
+      "name": "brionel-razpakovka",
+      "source": "./plugins/brionel-razpakovka",
+      "description": "Мини-распаковка партнёра BRIONEL (тест обновлений)",
+      "version": "1.0.0"
+    }
+  ]
+}
